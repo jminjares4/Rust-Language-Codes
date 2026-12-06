@@ -1,5 +1,5 @@
 fn main() {
-    use std::collect::HashMap;
+    use std::collections::HashMap;
 
     let mut scores = HashMap::new();
 

@@ -1,11 +1,12 @@
-use rand::Rng;
+use rand::prelude::*;
 use std::io; //using standard input and output // using rand
 use std::cmp::Ordering; //use match
 fn main() {
     //print to the terminal
     println!("Guess the number!");
 
-    let secret_number = rand::thread_rng().gen_range(1..101);
+    let secret_number = rand::rng().random_range(1..=100);
+
     println!("The secret number is: {}", secret_number);
 
     println!("Please input your guess.");
